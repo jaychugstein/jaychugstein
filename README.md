@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/header.gif" alt="Jay Chugstein: Arduboy games" width="512">
+  <img src="images/header-2.gif" alt="Jay Chugstein: Arduboy games" width="512">
 </p>
 
 <p align="center">
