@@ -20,6 +20,6 @@
 <a href="https://jaychugstein.github.io/Past-Future/"><img src="images/Past-Future.png" alt="Past Future" width="32%"></a>
 <a href="https://jaychugstein.github.io/Balloon-Babe/"><img src="images/Balloon-Babe.png" alt="Balloon Babe" width="32%"></a>
 <a href="https://jaychugstein.github.io/Come-On-Down/"><img src="images/Come-On-Down.png" alt="Come On Down" width="32%"></a>
-<a href="https://jaychugstein.github.io/Puck-The-Duck/"><img src="images/Puck-The-Duck.png" alt="Puck the Duck" width="32%"></a>
+<a href="https://jaychugstein.github.io/Puck-The-Duck/"><img src="images/Puck-The-Duck-2.png" alt="Puck the Duck" width="32%"></a>
 <a href="https://jaychugstein.github.io/Cannon-Father/"><img src="images/Cannon-Father.png" alt="Cannon Father" width="32%"></a>
 </p>
