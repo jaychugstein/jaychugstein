@@ -1,10 +1,12 @@
 <p align="center">
   <img src="images/header.gif" alt="Jay Chugstein: Arduboy games" width="512">
+<a href="https://jaychugstein.github.io/Minecart-Mayhem/"><img src="images/Minecart-Mayhem.png" alt="Minecart Mayhem" width="32%"></a>
 </p>
 
 <p align="center">
   <b>Handheld games for the Arduboy, by Jay Chugstein.</b><br>
   Tap a game to play it right in your browser. Most popular first.
+<a href="https://jaychugstein.github.io/Minecart-Mayhem/"><img src="images/Minecart-Mayhem.png" alt="Minecart Mayhem" width="32%"></a>
 </p>
 
 <p align="center">
@@ -22,4 +24,5 @@
 <a href="https://jaychugstein.github.io/Balloon-Babe/"><img src="images/Balloon-Babe.png" alt="Balloon Babe" width="32%"></a>
 <a href="https://jaychugstein.github.io/Come-On-Down/"><img src="images/Come-On-Down.png" alt="Come On Down" width="32%"></a>
 <a href="https://jaychugstein.github.io/Cannon-Father/"><img src="images/Cannon-Father.png" alt="Cannon Father" width="32%"></a>
+<a href="https://jaychugstein.github.io/Minecart-Mayhem/"><img src="images/Minecart-Mayhem.png" alt="Minecart Mayhem" width="32%"></a>
 </p>
