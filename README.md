@@ -25,3 +25,20 @@
 <a href="https://jaychugstein.github.io/Balloon-Babe/"><img src="images/Balloon-Babe.png" alt="Balloon Babe" width="32%"></a>
 <a href="https://jaychugstein.github.io/Cannon-Father/"><img src="images/Cannon-Father.png" alt="Cannon Father" width="32%"></a>
 </p>
+
+<br>
+
+<p align="center">
+  <img src="images/poom-header.gif" alt="Jay Chugstein: POOM apps" width="512">
+</p>
+
+<p align="center">
+  <b>Apps for the POOM, by Jay Chugstein.</b><br>
+  One finds creatures. One finds ghosts. Both are probably behind you.<br>
+  Tap one to see more and get it for your POOM.
+</p>
+
+<p align="center">
+<a href="https://github.com/jaychugstein/BEACON-Buddies"><img src="images/BEACON-Buddies.png" alt="BEACON Buddies" width="32%"></a>
+<a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="32%"></a>
+</p>

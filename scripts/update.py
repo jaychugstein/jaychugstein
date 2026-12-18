@@ -1,12 +1,14 @@
 # Puts the games on the profile page in order of popularity (most downloaded first).
 # Runs once a day on GitHub (see .github/workflows/popular.yml). To add a new game:
 # put it at the TOP of games.json (newest first) and add its title screen as images/<repo>.png.
+# POOM apps work the same way, in apps.json. They link to their repo, since they need a real POOM.
 import json, os, urllib.request
 
 USER = "jaychugstein"
 here = os.path.dirname(os.path.abspath(__file__))
 root = os.path.dirname(here)
 games = json.load(open(os.path.join(root, "games.json")))
+apps = json.load(open(os.path.join(root, "apps.json")))
 
 def downloads(repo):
     # For each release, count its most-downloaded file (FX games come as 2-3 files, so adding
@@ -21,13 +23,18 @@ def downloads(repo):
         raise SystemExit(f"{repo}: couldn't read downloads ({e}), so the page is left as it was")
     return sum(max([a["download_count"] for a in r.get("assets", [])] or [0]) for r in rel)
 
-for i, g in enumerate(games):
-    g["downloads"], g["newest"] = downloads(g["repo"]), i
-    print(f'{g["downloads"]:6}  {g["name"]}')
-games.sort(key=lambda g: (-g["downloads"], g["newest"]))   # most popular first; ties stay newest first
+def popular(things):
+    for i, g in enumerate(things):
+        g["downloads"], g["newest"] = downloads(g["repo"]), i
+        print(f'{g["downloads"]:6}  {g["name"]}')
+    things.sort(key=lambda g: (-g["downloads"], g["newest"]))   # most popular first; ties stay newest first
 
-tiles = "\n".join(f'<a href="https://{USER}.github.io/{g["repo"]}/"><img src="images/{g["repo"]}.png" alt="{g["name"]}" width="32%"></a>'
-                  for g in games)
+def tiles(things, link):
+    return "\n".join(f'<a href="{link.format(g["repo"])}"><img src="images/{g["repo"]}.png" alt="{g["name"]}" width="32%"></a>'
+                     for g in things)
+
+popular(games)
+popular(apps)
 readme = f'''<p align="center">
   <img src="images/header.gif" alt="Jay Chugstein: Arduboy games" width="512">
 </p>
@@ -39,7 +46,23 @@ readme = f'''<p align="center">
 </p>
 
 <p align="center">
-{tiles}
+{tiles(games, f"https://{USER}.github.io/{{}}/")}
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/poom-header.gif" alt="Jay Chugstein: POOM apps" width="512">
+</p>
+
+<p align="center">
+  <b>Apps for the POOM, by Jay Chugstein.</b><br>
+  One finds creatures. One finds ghosts. Both are probably behind you.<br>
+  Tap one to see more and get it for your POOM.
+</p>
+
+<p align="center">
+{tiles(apps, f"https://github.com/{USER}/{{}}")}
 </p>
 '''
 open(os.path.join(root, "README.md"), "w").write(readme)
