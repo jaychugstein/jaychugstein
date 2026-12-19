@@ -57,7 +57,7 @@ readme = f'''<p align="center">
 
 <p align="center">
   <b>Apps for the POOM, by Jay Chugstein.</b><br>
-  One finds creatures. One finds ghosts. Both are probably behind you.<br>
+  One finds creatures. One finds ghosts. One just wants to dance.<br>
   Tap one to see more and get it for your POOM.
 </p>
 
