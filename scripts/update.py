@@ -29,8 +29,8 @@ def popular(things):
         print(f'{g["downloads"]:6}  {g["name"]}')
     things.sort(key=lambda g: (-g["downloads"], g["newest"]))   # most popular first; ties stay newest first
 
-def tiles(things, link):
-    return "\n".join(f'<a href="{link.format(g["repo"])}"><img src="images/{g["repo"]}.png" alt="{g["name"]}" width="32%"></a>'
+def tiles(things, link, width=32):
+    return "\n".join(f'<a href="{link.format(g["repo"])}"><img src="images/{g["repo"]}.png" alt="{g["name"]}" width="{width}%"></a>'
                      for g in things)
 
 popular(games)
@@ -57,12 +57,12 @@ readme = f'''<p align="center">
 
 <p align="center">
   <b>Apps for the POOM, by Jay Chugstein.</b><br>
-  One finds creatures. One finds ghosts. One just wants to dance.<br>
+  One finds creatures. One finds ghosts. One wants to dance. One already knows.<br>
   Tap one to see more and get it for your POOM.
 </p>
 
 <p align="center">
-{tiles(apps, f"https://github.com/{USER}/{{}}")}
+{tiles(apps, f"https://github.com/{USER}/{{}}", 42)}
 </p>
 '''
 open(os.path.join(root, "README.md"), "w").write(readme)
