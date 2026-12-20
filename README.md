@@ -51,9 +51,9 @@
 <p align="center">
 <a href="https://github.com/jaychugstein/BEACON-Buddies"><img src="images/BEACON-Buddies.png" alt="BEACON Buddies" width="42%"></a>
 <a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="42%"></a>
-<a href="https://github.com/jaychugstein/MAGIC-POOM"><img src="images/MAGIC-POOM.png" alt="MAGIC POOM" width="42%"></a>
-<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
 <a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
+<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
+<a href="https://github.com/jaychugstein/MAGIC-POOM"><img src="images/MAGIC-POOM.png" alt="MAGIC POOM" width="42%"></a>
 </p>
 
 <p align="center">
