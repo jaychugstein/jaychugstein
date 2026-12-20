@@ -49,6 +49,16 @@ readme = f'''<p align="center">
 {tiles(games, f"https://{USER}.github.io/{{}}/")}
 </p>
 
+<p align="center">
+<a href="https://github.com/{USER}/Arduboy-Collection"><picture><source media="(prefers-color-scheme: light)" srcset="images/download-all-15-black.png"><img src="images/download-all-15.png" alt="Download all 15" width="280"></picture></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/divider.png" alt="" width="90%">
+</p>
+
 <br>
 
 <p align="center">
@@ -63,6 +73,10 @@ readme = f'''<p align="center">
 
 <p align="center">
 {tiles(apps, f"https://github.com/{USER}/{{}}", 42)}
+</p>
+
+<p align="center">
+<a href="https://github.com/{USER}/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="POOM flasher" width="280"></picture></a>
 </p>
 '''
 open(os.path.join(root, "README.md"), "w").write(readme)

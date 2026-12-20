@@ -26,6 +26,16 @@
 <a href="https://jaychugstein.github.io/Cannon-Father/"><img src="images/Cannon-Father.png" alt="Cannon Father" width="32%"></a>
 </p>
 
+<p align="center">
+<a href="https://github.com/jaychugstein/Arduboy-Collection"><picture><source media="(prefers-color-scheme: light)" srcset="images/download-all-15-black.png"><img src="images/download-all-15.png" alt="Download all 15" width="280"></picture></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/divider.png" alt="" width="90%">
+</p>
+
 <br>
 
 <p align="center">
@@ -44,4 +54,8 @@
 <a href="https://github.com/jaychugstein/MAGIC-POOM"><img src="images/MAGIC-POOM.png" alt="MAGIC POOM" width="42%"></a>
 <a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
 <a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/jaychugstein/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="POOM flasher" width="280"></picture></a>
 </p>
