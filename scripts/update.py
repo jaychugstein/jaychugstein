@@ -50,8 +50,8 @@ readme = f'''<p align="center">
 </p>
 
 <p align="center">
-<a href="https://{USER}.github.io/POOM-Apps/#arduboy"><img src="images/download-all-15-poom.png" alt="Download all 15 to POOM" width="418"></a><br>
-<a href="https://github.com/{USER}/Arduboy-Collection"><img src="images/download-all-15-arduboy.png" alt="Download all 15 to Arduboy" width="418"></a>
+<a href="https://github.com/{USER}/Arduboy-Collection"><img src="images/download-all-15-arduboy.png" alt="Download all 15 to Arduboy" width="418"></a><br>
+<a href="https://{USER}.github.io/POOM-Apps/#arduboy"><img src="images/download-all-15-poom.png" alt="Download all 15 to POOM" width="418"></a>
 </p>
 
 <br>
@@ -77,7 +77,7 @@ readme = f'''<p align="center">
 </p>
 
 <p align="center">
-<a href="https://github.com/{USER}/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="POOM flasher" width="280"></picture></a>
+<a href="https://github.com/{USER}/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="Flash an app to POOM" width="418"></picture></a>
 </p>
 '''
 open(os.path.join(root, "README.md"), "w").write(readme)
