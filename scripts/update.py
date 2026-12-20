@@ -50,7 +50,8 @@ readme = f'''<p align="center">
 </p>
 
 <p align="center">
-<a href="https://github.com/{USER}/Arduboy-Collection"><picture><source media="(prefers-color-scheme: light)" srcset="images/download-all-15-black.png"><img src="images/download-all-15.png" alt="Download all 15" width="280"></picture></a>
+<a href="https://{USER}.github.io/POOM-Apps/#arduboy"><img src="images/download-all-15-poom.png" alt="Download all 15 to POOM" width="418"></a><br>
+<a href="https://github.com/{USER}/Arduboy-Collection"><img src="images/download-all-15-arduboy.png" alt="Download all 15 to Arduboy" width="418"></a>
 </p>
 
 <br>

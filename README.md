@@ -27,7 +27,8 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/jaychugstein/Arduboy-Collection"><picture><source media="(prefers-color-scheme: light)" srcset="images/download-all-15-black.png"><img src="images/download-all-15.png" alt="Download all 15" width="280"></picture></a>
+<a href="https://jaychugstein.github.io/POOM-Apps/#arduboy"><img src="images/download-all-15-poom.png" alt="Download all 15 to POOM" width="418"></a><br>
+<a href="https://github.com/jaychugstein/Arduboy-Collection"><img src="images/download-all-15-arduboy.png" alt="Download all 15 to Arduboy" width="418"></a>
 </p>
 
 <br>
@@ -51,9 +52,9 @@
 <p align="center">
 <a href="https://github.com/jaychugstein/BEACON-Buddies"><img src="images/BEACON-Buddies.png" alt="BEACON Buddies" width="42%"></a>
 <a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="42%"></a>
-<a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
-<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
 <a href="https://github.com/jaychugstein/MAGIC-POOM"><img src="images/MAGIC-POOM.png" alt="MAGIC POOM" width="42%"></a>
+<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
+<a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
 </p>
 
 <p align="center">
