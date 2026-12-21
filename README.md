@@ -65,7 +65,7 @@
 
 <p align="center">
   <b>Tips go straight back into new games and apps.</b><br>
-  They pay for the Claude credits I build with, and for new devices to bring the games to, like another POOM, the CHGame and a Cardputer.
+  They pay for the costs associated with development and for new devices to bring the games to, like another POOM!
 </p>
 
 <p align="center">
