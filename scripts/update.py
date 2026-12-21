@@ -2,7 +2,7 @@
 # Runs once a day on GitHub (see .github/workflows/popular.yml). To add a new game:
 # put it at the TOP of games.json (newest first) and add its title screen as images/<repo>.png.
 # POOM apps work the same way, in apps.json. They link to their repo, since they need a real POOM.
-import json, os, urllib.request
+import base64, json, os, urllib.request
 
 USER = "jaychugstein"
 here = os.path.dirname(os.path.abspath(__file__))
@@ -35,6 +35,31 @@ def tiles(things, link, width=32):
 
 popular(games)
 popular(apps)
+
+def tip_bar():
+    # The tip goal bar: edit tips.json (raised and goal) and the page and bar update themselves.
+    t = json.load(open(os.path.join(root, "tips.json")))
+    raised, goal, money = float(t["raised"]), float(t["goal"]), t.get("money", "$")
+    def amt(x): return f"{money}{x:,.0f}" if x == int(x) else f"{money}{x:,.2f}"
+    share = 0 if goal <= 0 else max(0.0, min(1.0, raised / goal))
+    cur = (" " + t["currency"]) if t.get("currency") else ""
+    words = "GOAL REACHED, THANK YOU!" if share >= 1 else f"{amt(raised)} OF {amt(goal)}{cur} TOWARD {t['saving_for'].upper()}"
+    words = words.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    font = base64.b64encode(open(os.path.join(here, "poppins-bold-caps.woff"), "rb").read()).decode()
+    W, H, r = 836, 70, 14
+    fill = f'<rect width="{max(2 * r, W * share):.1f}" height="{H}" rx="{r}" fill="#35E07A"/>' if share > 0 else ""
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<style>@font-face{{font-family:"PoppinsCaps";src:url(data:font/woff;base64,{font}) format("woff");font-weight:700}}
+text{{font-family:"PoppinsCaps",Verdana,Arial,sans-serif;font-weight:700;font-size:28px;letter-spacing:2px}}</style>
+<clipPath id="c"><rect width="{W}" height="{H}" rx="{r}"/></clipPath>
+<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="#E4E8EE"/>{fill}</g>
+<text x="{W / 2}" y="{H / 2 + 10}" text-anchor="middle" fill="#041628">{words}</text>
+</svg>
+'''
+    open(os.path.join(root, "images", "tip-goal.svg"), "w").write(svg)
+    return f"{amt(raised)} of {amt(goal)}{cur} toward {t['saving_for']}"
+
+goal_words = tip_bar()
 readme = f'''<p align="center">
   <img src="images/header.gif" alt="Jay Chugstein: Arduboy games" width="512">
 </p>
@@ -78,6 +103,18 @@ readme = f'''<p align="center">
 
 <p align="center">
 <a href="https://github.com/{USER}/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="Flash an app to POOM" width="418"></picture></a>
+</p>
+
+<br>
+
+<p align="center">
+  <b>Tips go straight back into new games and apps.</b><br>
+  They pay for the Claude credits I build with, and for new devices to bring the games to, like another POOM, the CHGame and a Cardputer.
+</p>
+
+<p align="center">
+<img src="images/tip-goal.svg" alt="{goal_words}" width="418"><br>
+<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="418"></a>
 </p>
 '''
 open(os.path.join(root, "README.md"), "w").write(readme)

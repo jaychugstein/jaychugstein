@@ -60,3 +60,15 @@
 <p align="center">
 <a href="https://github.com/jaychugstein/POOM-Apps"><picture><source media="(prefers-color-scheme: light)" srcset="images/poom-flasher-black.png"><img src="images/poom-flasher.png" alt="Flash an app to POOM" width="418"></picture></a>
 </p>
+
+<br>
+
+<p align="center">
+  <b>Tips go straight back into new games and apps.</b><br>
+  They pay for the Claude credits I build with, and for new devices to bring the games to, like another POOM, the CHGame and a Cardputer.
+</p>
+
+<p align="center">
+<img src="images/tip-goal.svg" alt="$0 of $125 USD toward my next POOM" width="418"><br>
+<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="418"></a>
+</p>
