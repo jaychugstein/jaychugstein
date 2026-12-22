@@ -62,13 +62,26 @@
 </p>
 
 <br>
+<br>
+<br>
 
 <p align="center">
-  <b>Tips go straight back into new games and apps.</b><br>
-  They pay for the Claude credits I build with, and for new devices to bring the games to, like another POOM, the CHGame and a Cardputer.
+<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="280"></a>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/divider.png" alt="" width="90%">
+</p>
+
+<br>
+
+<p align="center">
+  <b>On The Prowl with Jay Chugstein</b><br>
+  A family-friendly nature show about Ontario and international wildlife, with a retro educational-TV feel.
 </p>
 
 <p align="center">
-<img src="images/tip-goal.svg" alt="$0 of $125 USD toward my next POOM" width="418"><br>
-<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="418"></a>
+<a href="https://youtube.com/playlist?list=PL4qncU6983oVX363t1H874okQi3zF4ynn"><img src="images/on-the-prowl-youtube.png" alt="Watch Jay On YouTube" width="418"></a>
 </p>
