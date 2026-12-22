@@ -62,14 +62,6 @@
 </p>
 
 <br>
-<br>
-<br>
-
-<p align="center">
-<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="280"></a>
-</p>
-
-<br>
 
 <p align="center">
   <img src="images/divider.png" alt="" width="90%">
@@ -83,5 +75,6 @@
 </p>
 
 <p align="center">
-<a href="https://youtube.com/playlist?list=PL4qncU6983oVX363t1H874okQi3zF4ynn"><img src="images/on-the-prowl-youtube.png" alt="Watch Jay On YouTube" width="418"></a>
+<a href="https://youtube.com/playlist?list=PL4qncU6983oVX363t1H874okQi3zF4ynn"><img src="images/on-the-prowl-youtube.png" alt="Watch Jay On YouTube" width="418"></a><br>
+<a href="https://paypal.me/jordandelarge"><img src="images/tip-jay-paypal.png" alt="Tip Jay on PayPal" width="280"></a>
 </p>
