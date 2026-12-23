@@ -45,7 +45,7 @@
 
 <p align="center">
   <b>Apps for the POOM, by Jay Chugstein.</b><br>
-  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles.<br>
+  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles. One plays the Bitcoin lottery.<br>
   Tap one to see more and get it for your POOM.
 </p>
 
@@ -55,6 +55,7 @@
 <a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
 <a href="https://github.com/jaychugstein/MAGIC-POOM-BALL"><img src="images/MAGIC-POOM-BALL.png" alt="MAGIC POOM BALL" width="42%"></a>
 <a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="42%"></a>
+<a href="https://github.com/jaychugstein/Lucky-Little-Lottery"><img src="images/Lucky-Little-Lottery.png" alt="Lucky Little Lottery" width="42%"></a>
 </p>
 
 <p align="center">
