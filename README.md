@@ -56,9 +56,9 @@
 <a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="32%"></a>
 <a href="https://github.com/jaychugstein/MAGIC-POOM-BALL"><img src="images/MAGIC-POOM-BALL.png" alt="MAGIC POOM BALL" width="32%"></a>
 <a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="32%"></a>
-<a href="https://github.com/jaychugstein/On-The-Prowl"><img src="images/On-The-Prowl.png" alt="ON THE PROWL" width="32%"></a>
 <a href="https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR"><img src="images/SUPER-HAMSTER-BALL-JR.png" alt="SUPER HAMSTER BALL JR" width="32%"></a>
 <a href="https://github.com/jaychugstein/KAREN"><img src="images/KAREN.png" alt="KAREN" width="32%"></a>
+<a href="https://github.com/jaychugstein/On-The-Prowl"><img src="images/On-The-Prowl.png" alt="ON THE PROWL" width="32%"></a>
 <a href="https://github.com/jaychugstein/PASSPORT-PIXELS"><img src="images/PASSPORT-PIXELS.png" alt="PASSPORT PIXELS" width="32%"></a>
 </p>
 
