@@ -50,16 +50,16 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/jaychugstein/Lucky-Little-Lottery"><img src="images/Lucky-Little-Lottery.png" alt="Lucky Little Lottery" width="42%"></a>
-<a href="https://github.com/jaychugstein/BEACON-Buddies"><img src="images/BEACON-Buddies.png" alt="BEACON Buddies" width="42%"></a>
-<a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="42%"></a>
-<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="42%"></a>
-<a href="https://github.com/jaychugstein/MAGIC-POOM-BALL"><img src="images/MAGIC-POOM-BALL.png" alt="MAGIC POOM BALL" width="42%"></a>
-<a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="42%"></a>
-<a href="https://github.com/jaychugstein/On-The-Prowl"><img src="images/On-The-Prowl.png" alt="ON THE PROWL" width="42%"></a>
-<a href="https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR"><img src="images/SUPER-HAMSTER-BALL-JR.png" alt="SUPER HAMSTER BALL JR" width="42%"></a>
-<a href="https://github.com/jaychugstein/KAREN"><img src="images/KAREN.png" alt="KAREN" width="42%"></a>
-<a href="https://github.com/jaychugstein/PASSPORT-PIXELS"><img src="images/PASSPORT-PIXELS.png" alt="PASSPORT PIXELS" width="42%"></a>
+<a href="https://github.com/jaychugstein/Lucky-Little-Lottery"><img src="images/Lucky-Little-Lottery.png" alt="Lucky Little Lottery" width="32%"></a>
+<a href="https://github.com/jaychugstein/BEACON-Buddies"><img src="images/BEACON-Buddies.png" alt="BEACON Buddies" width="32%"></a>
+<a href="https://github.com/jaychugstein/IM-LOSING-MY-MARBLES"><img src="images/IM-LOSING-MY-MARBLES.png" alt="I'M LOSING MY MARBLES" width="32%"></a>
+<a href="https://github.com/jaychugstein/POOM-BOX"><img src="images/POOM-BOX.png" alt="POOM BOX" width="32%"></a>
+<a href="https://github.com/jaychugstein/MAGIC-POOM-BALL"><img src="images/MAGIC-POOM-BALL.png" alt="MAGIC POOM BALL" width="32%"></a>
+<a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="32%"></a>
+<a href="https://github.com/jaychugstein/On-The-Prowl"><img src="images/On-The-Prowl.png" alt="ON THE PROWL" width="32%"></a>
+<a href="https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR"><img src="images/SUPER-HAMSTER-BALL-JR.png" alt="SUPER HAMSTER BALL JR" width="32%"></a>
+<a href="https://github.com/jaychugstein/KAREN"><img src="images/KAREN.png" alt="KAREN" width="32%"></a>
+<a href="https://github.com/jaychugstein/PASSPORT-PIXELS"><img src="images/PASSPORT-PIXELS.png" alt="PASSPORT PIXELS" width="32%"></a>
 </p>
 
 <p align="center">

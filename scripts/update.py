@@ -74,7 +74,7 @@ readme = f'''<p align="center">
 </p>
 
 <p align="center">
-{tiles(apps, f"https://github.com/{USER}/{{}}", 42)}
+{tiles(apps, f"https://github.com/{USER}/{{}}")}
 </p>
 
 <p align="center">
