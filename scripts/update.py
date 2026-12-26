@@ -69,7 +69,7 @@ readme = f'''<p align="center">
 
 <p align="center">
   <b>Apps for the POOM, by Jay Chugstein.</b><br>
-  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles. One plays the Bitcoin lottery. One is out looking for a moose. One is judging your neighbours. One is a hamster in a ball.<br>
+  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles. One plays the Bitcoin lottery. One is out looking for a moose. One is judging your neighbours. One turns your passport photo into pixels. One is a hamster in a ball.<br>
   Tap one to see more and get it for your POOM.
 </p>
 
