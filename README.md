@@ -45,7 +45,7 @@
 
 <p align="center">
   <b>Apps for the POOM, by Jay Chugstein.</b><br>
-  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles. One plays the Bitcoin lottery. One is out looking for a moose. One is judging your neighbours. One turns your passport photo into pixels. One is a hamster in a ball.<br>
+  One finds creatures. One finds ghosts. One wants to dance. One already knows. One is losing its marbles. One plays the Bitcoin lottery. One is out looking for a moose. One is judging your neighbours. One turns your passport photo into pixels. One is a hamster in a ball. One comes with a free haunted house.<br>
   Tap one to see more and get it for your POOM.
 </p>
 
@@ -57,6 +57,7 @@
 <a href="https://github.com/jaychugstein/MAGIC-POOM-BALL"><img src="images/MAGIC-POOM-BALL.png" alt="MAGIC POOM BALL" width="32%"></a>
 <a href="https://github.com/jaychugstein/On-The-Prowl"><img src="images/On-The-Prowl.png" alt="ON THE PROWL" width="32%"></a>
 <a href="https://github.com/jaychugstein/PolterPoom"><img src="images/PolterPoom.png" alt="PolterPoom" width="32%"></a>
+<a href="https://github.com/jaychugstein/MORTIMER-MANOR"><img src="images/MORTIMER-MANOR.png" alt="MORTIMER MANOR" width="32%"></a>
 <a href="https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR"><img src="images/SUPER-HAMSTER-BALL-JR.png" alt="SUPER HAMSTER BALL JR" width="32%"></a>
 <a href="https://github.com/jaychugstein/KAREN"><img src="images/KAREN.png" alt="KAREN" width="32%"></a>
 <a href="https://github.com/jaychugstein/PASSPORT-PIXELS"><img src="images/PASSPORT-PIXELS.png" alt="PASSPORT PIXELS" width="32%"></a>
