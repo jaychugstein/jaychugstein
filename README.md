@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/jaychugstein/DIVORCED-DOUGS-SLOT-CAR-RACING"><img src="images/DIVORCED-DOUGS-SLOT-CAR-RACING.png" alt="DIVORCED DOUG'S SLOT CAR RACING" width="32%"></a>
 <a href="https://github.com/jaychugstein/MORTIMER-MANOR"><img src="images/MORTIMER-MANOR.png" alt="MORTIMER MANOR" width="32%"></a>
 <a href="https://github.com/jaychugstein/SUPER-HAMSTER-BALL-JR"><img src="images/SUPER-HAMSTER-BALL-JR.png" alt="SUPER HAMSTER BALL JR" width="32%"></a>
 <a href="https://github.com/jaychugstein/KAREN"><img src="images/KAREN.png" alt="KAREN" width="32%"></a>
