@@ -8,6 +8,7 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/jaychugstein/NEWS-FLASH"><img src="images/NEWS-FLASH.png" alt="NEWS FLASH" width="32%"></a>
 <a href="https://github.com/jaychugstein/AD-BOUNCER"><img src="images/AD-BOUNCER.png" alt="AD BOUNCER" width="32%"></a>
 <a href="https://github.com/jaychugstein/NIMBUS"><img src="images/NIMBUS.png" alt="NIMBUS" width="32%"></a>
 <a href="https://github.com/jaychugstein/DIVORCED-DOUGS-SLOT-CAR-RACING"><img src="images/DIVORCED-DOUGS-SLOT-CAR-RACING.png" alt="DIVORCED DOUG'S SLOT CAR RACING" width="32%"></a>
